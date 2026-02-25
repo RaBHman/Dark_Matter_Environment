@@ -1,6 +1,7 @@
 (* ::Package:: *)
 
 (* Created with the Wolfram Language : www.wolfram.com *)
+(*Created by: Mostafizur Rahman*)
 (*-----------------------Source Coefficients---------------------------------------------------*)
 (*Here, quntities like "Subsuperscript[A, 0,lm, (1,0)]" are represented as A0lm, 
 and quntities like "Subsuperscript[A, 0,lm, (1,1)]" are represented as \[Delta]A0lm*)
